@@ -1,0 +1,70 @@
+{
+  "claims": [
+    {
+      "name": "CryoPreserve Plus revival promise",
+      "kind": "cryonics",
+      "design": "none",
+      "sample": 0,
+      "peer_reviewed": false,
+      "replicated": false,
+      "human": false,
+      "conflict": true,
+      "claimed_effect_pct": 100
+    },
+    {
+      "name": "Senolytic X mouse lifespan",
+      "kind": "therapy",
+      "design": "animal",
+      "sample": 120,
+      "peer_reviewed": true,
+      "replicated": false,
+      "human": false,
+      "conflict": false,
+      "claimed_effect_pct": 25
+    },
+    {
+      "name": "Metformin-like longevity cohort",
+      "kind": "therapy",
+      "design": "cohort",
+      "sample": 4200,
+      "peer_reviewed": true,
+      "replicated": true,
+      "human": true,
+      "conflict": false,
+      "claimed_effect_pct": 12
+    },
+    {
+      "name": "NAD booster supplement",
+      "kind": "supplement",
+      "design": "anecdote",
+      "sample": 30,
+      "peer_reviewed": false,
+      "replicated": false,
+      "human": true,
+      "conflict": true,
+      "claimed_effect_pct": 40
+    },
+    {
+      "name": "Partial reprogramming in cells",
+      "kind": "therapy",
+      "design": "in_vitro",
+      "sample": 0,
+      "peer_reviewed": true,
+      "replicated": false,
+      "human": false,
+      "conflict": false,
+      "claimed_effect_pct": 60
+    },
+    {
+      "name": "Exercise-mimetic pill RCT",
+      "kind": "therapy",
+      "design": "rct",
+      "sample": 640,
+      "peer_reviewed": true,
+      "replicated": false,
+      "human": true,
+      "conflict": false,
+      "claimed_effect_pct": 18
+    }
+  ]
+}
