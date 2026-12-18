@@ -1,0 +1,15 @@
+[package]
+name = "ara2083"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 2083 Cryonics and Life Extension Claims Lab - local evidence checker, no external crates"
+license = "MIT"
+[lib]
+name = "ara2083"
+path = "src/lib.rs"
+[[bin]]
+name = "ara2083"
+path = "src/main.rs"
+[profile.release]
+opt-level = 3
+debug = false
